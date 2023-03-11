@@ -1,0 +1,1 @@
+unprotected wiki paged, attack poc by tinupentest
